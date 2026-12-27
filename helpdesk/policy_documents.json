@@ -1,0 +1,50 @@
+[
+  {
+    "id": "HR-01",
+    "title": "Annual leave",
+    "body": "Employees receive 18 annual leave days per calendar year. Request leave in the HR portal at least three working days in advance. Unused annual leave is carried forward up to five days.",
+    "keywords": "annual leave vacation holiday paid time off PTO carry forward days"
+  },
+  {
+    "id": "HR-02",
+    "title": "Sick leave",
+    "body": "Employees receive 12 sick leave days per year. A medical certificate is required for absences longer than two consecutive working days.",
+    "keywords": "sick illness medical certificate sick leave"
+  },
+  {
+    "id": "HR-03",
+    "title": "Remote work",
+    "body": "Employees may work remotely up to two days per week with manager approval. Use the HR portal to request additional remote days.",
+    "keywords": "remote work home hybrid WFH manager"
+  },
+  {
+    "id": "HR-04",
+    "title": "Expense reimbursement",
+    "body": "Submit itemized receipts within 30 calendar days of the expense. Manager-approved claims are paid in the next payroll cycle.",
+    "keywords": "expense reimbursement receipts claim payment travel"
+  },
+  {
+    "id": "IT-01",
+    "title": "Password reset",
+    "body": "Use the self-service password reset portal at https://password.example.invalid. If you cannot access the portal, create an IT support ticket.",
+    "keywords": "password reset forgot login account access locked"
+  },
+  {
+    "id": "IT-02",
+    "title": "Lost equipment",
+    "body": "Report a lost or stolen work device immediately to IT. Create a high-priority ticket and do not attempt to remotely erase the device yourself.",
+    "keywords": "lost stolen laptop phone device equipment"
+  },
+  {
+    "id": "IT-03",
+    "title": "VPN access",
+    "body": "Install the approved VPN client from the software portal, sign in with corporate credentials, and complete multi-factor authentication. Contact IT if connection fails.",
+    "keywords": "vpn connection access network mfa client"
+  },
+  {
+    "id": "IT-04",
+    "title": "Software installation",
+    "body": "Install approved applications through the company software portal. Submit an IT ticket for applications absent from the catalog.",
+    "keywords": "software install application approved catalog"
+  }
+]
